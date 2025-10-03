@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home-Page</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="navbar">
+    <strong>POT</strong>
+    <a href="about.html">About</a>
+    <a href="s1h">Sezone 1 Hardware</a>
+    <a href="s1s">Sezone 1 Software</a>
+    <a href="fac">Facbook</a>
+    <a href="comad.html">Comunity</a>
+    <a href="login.html">Login</a>
+    <a href="Rate.html">Rate</a>
+</div>
+
+   <h1>welcome</h1> 
+<p> 
+    Lorem ipsum dolor sit amet consectetur 
+    adipisicing elit. Maiores fuga totam aut at et sequi 
+    tenetur dicta, doloremque facere consequuntur!
+</p>
+<!-- <?php
+$conn = new mysqli('localhost','root','','pot');
+$res = mysqli_query($conn,"SELECT * FROM event");
+
+while($row = mysqli_fetch_assoc($res)) {
+    $id = $row['id'];
+    $title = $row['title'];
+    $des = $row['des'];
+    $img = $row['image']; // مسار الصورة
+
+    echo "
+    <div class='menu-card'>        
+        <div class='menu-info'>
+          <h6>#$id</h6>
+            <h3>$title</h3>
+            <p>$des</p>
+            <img src='$img' >
+        </div>
+    </div>
+    ";
+}
+?> -->
+     <h4>هنا هيظهر الايفنتات والبوستات بتاعتنا واهم صفحة هى دى </h4>
+        <div class='menu-info'>
+          <h6>#$id</h6>
+            <h3>$title</h3>
+            <p>$des</p>
+            <div class='menu-card'>   
+            <img src='$img' >
+        </div>
+    </div>
+</body>
+</html>

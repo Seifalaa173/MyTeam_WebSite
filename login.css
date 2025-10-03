@@ -1,0 +1,98 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  background: #111;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar strong {
+  margin-right: auto;
+  font-size: 22px;
+  color: #00e0ff;
+  letter-spacing: 2px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #00e0ff;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a1a, #222, #111);
+}
+
+/* Login Form */
+form {
+  background: #1e1e1e;
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.5);
+  width: 350px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ddd;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: white;
+  font-size: 15px;
+}
+
+form input:focus {
+  outline: none;
+  border: 1px solid #00e0ff;
+  background: #333;
+}
+
+.fristlog {
+  width: 100%;
+  padding: 12px;
+  background: #00e0ff;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fristlog:hover {
+  background: #00b3cc;
+}

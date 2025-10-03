@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN-PAGE</title>
+    <link rel="stylesheet" href="a_d_m_i_n.css">
+</head>
+<body>
+    <div class="navbar">
+    <strong>POT</strong>
+     <a href="login.html">Login</a>
+    <a href="index.html">Home</a>
+    <a href="comad.html">Comunity-Adminstration</a>
+    <a href="r_ad.html">Hr</a>
+    <a href="rate.html">Rate</a>
+   
+</div>
+
+
+<form method="post">
+    <fieldset>
+        <label >ID for delete</label>
+    <input type="number" name="id">
+    </fieldset>
+    <br><br>
+<fieldset>
+    <label>TITLE</label>
+<input type="text" name="title" >
+<br><br>
+<label>DESCRIPTION</label>
+<textarea  name="des" ></textarea>
+<br><br>
+<label>IMAGE</label>
+<input type="text" name="image" >
+<br><br>
+<button type="Submit" name="submit">Submit</button>
+ <br><br>
+   <button name="delete">Delete-Event</button>
+    <br><br>
+    <button name="del">Delete-About</button>
+</fieldset>
+</form>
+
+
+<fieldset>
+    <h1>About</h1>
+    <!-- اكواد الباك اند  -->
+
+    <!-- <?php
+    $conn = new mysqli('localhost','root','','pot');
+if (isset($_POST['submit'])){
+    $title = $_POST['title'];
+    $des = $_POST['des'];
+    $image = $_POST['image'];
+    $sql = mysqli_query($conn,"INSERT INTO event (title,des,image) VALUES ('$title','$des','$image')");
+    echo "<h4>Well Done <h4>";
+}
+if(isset($_POST['delete'])){
+    $id = $_POST['id'];
+     $sqll = mysqli_query($conn,"DELETE  FROM event WHERE id='$id'");
+    echo "<h4>Well Done He is delete<h4>";
+}
+if(isset($_POST['del'])){
+    $id = $_POST['id'];
+     $slql = mysqli_query($conn,"DELETE  FROM about WHERE id='$id'");
+    echo "<h4>Well Done He is delete<h4>";
+}
+
+$res = mysqli_query($conn,"SELECT * FROM about");
+
+while($row = mysqli_fetch_assoc($res)) {
+    $id = $row['id'];
+    $name = $row['name'];
+    $number = $row['number'];
+    $problime = $row['problime']; 
+    echo "
+
+        <div class='info'>
+          <h6>#$id</h6>
+            <h3>$name</h3>
+            <h4>$number</h4>
+            <p>$problime</p>
+        </div>
+    ";
+}
+    ?> -->
+   <h4> اعمل حساب ان هنا هتطلع مسدج من اليوسر وده نموذج اشتغل علية</h4>
+    <div class='info'>
+          <h6>id</h6>
+            <h3>name</h3>
+            <h4>number</h4>
+            <p>problime</p>
+        </div>
+</fieldset>
+</body>
+</html>

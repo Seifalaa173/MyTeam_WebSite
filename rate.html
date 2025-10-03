@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="rate.css">
+  <title>Rate</title>
+</head>
+<body>
+  <!-- rate page -->
+  
+  <!-- <?php
+  $conn = new mysqli("localhost","root","","pot");
+  if(isset($_POST['submit'])){
+    $email = $_POST['email'];
+    $password = $_POST['password'];
+    $sql = mysqli_query($conn, "SELECT * FROM login WHERE email='$email' AND password='$password'");
+    if (mysqli_num_rows($sql)==1){
+      
+    
+    
+    $password = $_POST['password'];
+    
+    $sql = mysqli_query($conn,"SELECT name FROM rate WHERE student_id='$password'");
+    while($row = mysqli_fetch_assoc($sql)) {
+      $name =$row['name'];
+      echo $name;
+      break;
+      
+      }
+      $res = mysqli_query($conn,"SELECT * FROM rate WHERE student_id='$password'");
+      
+      
+      
+      
+      while($row = mysqli_fetch_assoc($res)) {
+        
+      $meeting = $row['meeting'];
+      $task = $row['task'];
+      $event = $row['event']; 
+      $other = $row['other']; 
+      $tota = $num + $meeting +$task +$event +$other;
+      $week = $week + 1;
+      echo "
+      <div class='info'>
+        <h2>Week $week</h2>
+        <h3>Meeting : $meeting</h3>
+        <h3>Task : $task</h3>
+        <h3>Event : $event</h3>
+        <h3>other : $other</h3>
+        <h3>Total : $tota</h3>
+      </div>
+      ";
+      }
+      
+      }
+      elseif ($email == 'admin@pot' && $password == '2025') {
+        header("location:a_d_m_i_n.php");
+        }
+        elseif ($email == 'hr@pot' && $password == '2025') {
+          header("location:r_ad.php");
+          }
+          else {
+            
+          header("location:login.php");
+          
+          }
+ }
+ 
+
+ ?> -->
+<div class="navbar">
+    <strong>POT</strong>
+    <a href="a_d_m_i_n.html">Dashboard</a>
+    <a href="login.html">Login</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+</div>
+ <h1>name</h1>
+ <div class='info'>
+   <h2>Week $week</h2>
+   <h3>Meeting : $meeting</h3>
+   <h3>Task : $task</h3>
+   <h3>Event : $event</h3>
+   <h3>other : $other</h3>
+   <h3>Total : $tota</h3>
+  </div>
+</body>
+</html>

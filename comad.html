@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunity-Adminstration</title>
+    <link rel="stylesheet" href="comad.css">
+</head>
+<body>
+    <div class="navbar">
+    <strong>POT</strong>
+    <a href="a_d_m_i_n.html">Dashboard</a>
+    <a href="r_ad.html">Hr</a>
+    <a href="login.html">Login</a>
+    <a href="index.html">Home</a>
+    <a href="Rate.html">Rate</a>
+</div>
+    <form  method="post">
+<label >ID for delete</label>
+<input type="number" name="id">
+<br><br>
+<button name="del"> Delete</button>
+
+    </form>
+</body>
+</html>
+<!-- <?php
+$conn = new mysqli('localhost','root','','pot');
+if (isset($_POST['del'])){
+    $id = $_POST['id'];
+
+   $sql = mysqli_query($conn,"DELETE  FROM com WHERE id='$id'");
+    echo "<h4>Well Done <h4>";
+}
+$res = mysqli_query($conn,"SELECT * FROM com");
+while($row = mysqli_fetch_assoc($res)) {
+    $id = $row['id'];
+    $post = $row['post'];
+   
+    echo "
+        <div class='menu-info'>
+          <h6>#$id</h6>
+            <h3>$post</h3>
+    </div>
+    ";}
+?> -->
+<h4>هنا هيظهر الكومنتات وده نموذج </h4>
+<div class='menu-info'>
+          <h6>#$id</h6>
+            <h3>$post</h3>
+            </div>

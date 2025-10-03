@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR-Page</title>
+    <link rel="stylesheet" href="r_ad.css">
+</head>
+<body>
+      <div class="navbar">
+    <strong>POT</strong>
+    <a href="a_d_m_i_n.html">Dashboard</a>
+    <a href="login.html">Login</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="rate.html">Rate</a>
+</div>
+    <form method="post" >
+        <label >id for student</label>
+        <input type="number" name="id">
+        <br><br>
+        <label>Name for student</label>
+        <input type="text" name="name">
+        <br><br>
+        <label >meeting for student</label>
+        <input type="number" name="met">
+        <br><br>
+        <label >task for student</label>
+        <input type="number" name="task">
+        <br><br>
+        <label >event for student</label>
+        <input type="number" name="event">
+        <br><br>
+        <label >other for student</label>
+        <input type="number" name="other">
+        <br><br>
+        <button name="sub">send</button>
+    </form>
+</body>
+</html>
+<!-- <?php
+$conn = new mysqli('localhost','root','','pot');
+if (isset($_POST['sub'])){
+    $id = $_POST['id'];
+    $name = $_POST['name'];
+    $met = $_POST['met'];
+    $task = $_POST['task'];
+    $event = $_POST['event'];
+    $other = $_POST['other'];
+    $sql = mysqli_query($conn,"INSERT INTO rate (student_id,name,meeting,task,event,other) VALUES ('$id','$name','$met','$task','$event','$other')");
+    echo "<h4>Well Done <h4>";
+}
+?> -->

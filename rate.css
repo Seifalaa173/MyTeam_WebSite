@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  padding-top: 80px; /* علشان يسيب مكان للنافبار */
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1e293b;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+.navbar strong {
+  margin-right: auto;
+  font-size: 22px;
+  font-weight: bold;
+  color: #38bdf8; /* لبني نيون */
+  letter-spacing: 2px;
+}
+
+.navbar a {
+  color: #f8fafc;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 16px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+  transform: translateY(-2px);
+}
+
+/* Student Name */
+h1 {
+  font-size: 2rem;
+  color: #38bdf8;
+  margin: 30px 0 20px;
+}
+
+/* Info Card */
+.info {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px auto;
+  width: 400px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  transition: transform 0.2s ease;
+  text-align: left;
+}
+
+.info:hover {
+  transform: translateY(-5px);
+}
+
+.info h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #fbbf24;
+  border-bottom: 2px solid #fbbf24;
+  padding-bottom: 6px;
+}
+
+.info h3 {
+  font-size: 1rem;
+  margin: 8px 0;
+  color: #e2e8f0;
+}
+
+.info h3:last-child {
+  font-weight: bold;
+  color: #34d399;
+}

@@ -1,0 +1,150 @@
+/* Reset بسيط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* تنسيق البودي */
+body {
+    background: #f5f6fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* شريط الناف بار */
+.navbar {
+    background: #222;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.navbar strong {
+    font-size: 20px;
+    color: #00d8ff;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: #ddd;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #00d8ff;
+}
+
+/* الفورم */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    max-width: 700px;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #00d8ff;
+    outline: none;
+}
+
+/* الأزرار */
+button {
+    background: #00d8ff;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px 5px 10px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #009fbb;
+}
+
+/* سكشن about */
+fieldset h1 {
+    margin-bottom: 15px;
+    color: #222;
+    font-size: 22px;
+}
+
+/* الكارت بتاع info */
+.info {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.info h6 {
+    font-size: 12px;
+    color: #888;
+}
+
+.info h3 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.info h4 {
+    font-size: 14px;
+    color: #555;
+}
+
+.info p {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbar a {
+        margin: 10px 0 0 0;
+    }
+    form {
+        width: 100%;
+    }
+}

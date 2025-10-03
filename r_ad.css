@@ -1,0 +1,123 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+/* Navbar */
+.navbar {
+  width: 100%;
+  background: linear-gradient(90deg, #0a0a0a, #111, #0a0a0a);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar strong {
+  margin-right: auto;
+  font-size: 24px;
+  color: #00e0ff;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  position: relative;
+  transition: 0.3s;
+  font-size: 16px;
+  padding-bottom: 4px;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00e0ff;
+  left: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #00e0ff;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+
+/* Page Background */
+body {
+  background: linear-gradient(135deg, #1a1a1a, #222, #111);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 60px);
+  flex-direction: column;
+  padding-top: 50px;
+}
+
+/* Form */
+form {
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.5);
+  width: 400px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ddd;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: white;
+  font-size: 15px;
+}
+
+form input:focus {
+  outline: none;
+  border: 1px solid #00e0ff;
+  background: #333;
+}
+
+/* Button */
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #00e0ff;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #00b3cc;
+}
